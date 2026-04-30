@@ -1,4 +1,4 @@
-# 🎙 VoiceShield AI — Deepfake Audio Detector
+# 🎙 Deepfake Audio Detector
 
 A full-stack web application that detects whether an audio clip is a **real human voice** or an **AI-generated / deepfake voice**.
 
